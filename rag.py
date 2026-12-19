@@ -7,7 +7,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_community.embeddings import HuggingFaceEmbeddings
 
 class SalesRAG:
-    def __init__(self, persist_dir="/content/axis_sales_bot/chroma_products", model="openai/gpt-oss-20b"):
+    def __init__(self, persist_dir="./chroma_products", model="openai/gpt-oss-20b"):
         self.embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
         self.vectorstore = Chroma(
             persist_directory=persist_dir,
