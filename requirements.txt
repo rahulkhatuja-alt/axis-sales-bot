@@ -6,4 +6,4 @@ langchain-chroma==0.1.4
 chromadb==0.5.20
 pandas==2.2.3
 pypdf==5.1.0
-sentence-transformers
+sentence-transformers==2.5.1
